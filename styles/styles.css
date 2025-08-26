@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #ddd;
+    display: flex;
+    gap: 24px;
+}
+
+.icon {
+    height: 24px;
+    width: 24px;
+}
+
+.photo {
+    height: 360px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+ul {
+    list-style-type: none;
+}
